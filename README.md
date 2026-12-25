@@ -1,0 +1,1 @@
+Filters JSON lines from invoice PDF workers by syslog severity, writing matching compact JSON records and returning strict exit codes.
