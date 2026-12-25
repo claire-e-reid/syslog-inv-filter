@@ -10,3 +10,5 @@ fn main() -> ExitCode {
     }
     if matched > 0 { ExitCode::SUCCESS } else { ExitCode::from(3) }
 }
+#[allow(dead_code)]
+fn is_flag(s: &str) -> bool { s.starts_with('-') }
