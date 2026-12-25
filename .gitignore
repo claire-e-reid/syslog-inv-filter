@@ -1,0 +1,8 @@
+# claire-e-reid/syslog-inv-filter
+target/
+tmp/
+.pytest_cache/
+.vscode/
+coverage/
+.direnv/
+.DS_Store
